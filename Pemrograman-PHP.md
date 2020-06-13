@@ -22,7 +22,6 @@ Kode HTML :
 4. Membuat Input form Jenis Kelamin. Dengan menuliskan kode berikut. Input Type = Radio artinya data yang diterima akan ditampilkan dalam bentuk RadioButton. kode Value berfungsi untuk membedakan antara radio button yang satu dengan yang lain.
 
 ![4](https://user-images.githubusercontent.com/62318609/84558400-e04d9a00-ad5c-11ea-9c79-6ddff47687c2.JPG)
-![5](https://user-images.githubusercontent.com/62318609/84558402-e17ec700-ad5c-11ea-81e0-7b3841375499.JPG)
 
 5. Membuat Input pilihan dari Program Studi. Dengan menuliskan kode berikut. Kode <SELECT NAME="PRODI" > digunakan untuk teks pembuka dan untuk penutup </SELECT>. Kode <OPTION VALUE="FISIKA">FISIKA merupakan isi dari selectbox.
 
