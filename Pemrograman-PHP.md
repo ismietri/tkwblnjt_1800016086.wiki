@@ -55,6 +55,8 @@
 ![outputlat1b](https://user-images.githubusercontent.com/62318609/84563271-819c1680-ad84-11ea-8f4f-c6ce9138a541.JPG)
 
 **Nomor 2**
+
+
 ![lat2](https://user-images.githubusercontent.com/62318609/84558407-e3488a80-ad5c-11ea-935c-baa9fed0607e.JPG)
 ![lat21](https://user-images.githubusercontent.com/62318609/84558392-db88e600-ad5c-11ea-9f58-6068c2251a80.JPG)
 
