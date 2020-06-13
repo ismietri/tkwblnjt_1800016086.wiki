@@ -1,11 +1,9 @@
 ### Tugas
 
 
-(![lat1](https://user-images.githubusercontent.com/62318609/84558404-e3488a80-ad5c-11ea-82ef-fd546553a65a.JPG)
+![lat1](https://user-images.githubusercontent.com/62318609/84558404-e3488a80-ad5c-11ea-82ef-fd546553a65a.JPG)
 
 Kode HTML :
-
-![1](https://user-images.githubusercontent.com/62318609/84558393-dcba1300-ad5c-11ea-91f1-5de247f9e9f4.JPG)
 
 1. Menuliskan kode berikut untuk memulai pembuatan form
 
