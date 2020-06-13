@@ -3,7 +3,7 @@
 
 ![lat1](https://user-images.githubusercontent.com/62318609/84558404-e3488a80-ad5c-11ea-82ef-fd546553a65a.JPG)
 
-Kode HTML :
+**Kode HTML :**
 
 1. Menuliskan kode berikut untuk memulai pembuatan form
 
@@ -31,7 +31,7 @@ Kode HTML :
 
 ![6](https://user-images.githubusercontent.com/62318609/84558403-e2aff400-ad5c-11ea-9bb6-082c2d6117d0.JPG)
 
-Kode PHP:
+**Kode PHP:**
 
 1. Menuliskan kode awal dari HTML(Disini saya menggabungkan HTML dan PHP, dimana tabel menggunakan kode html).
 
@@ -49,16 +49,16 @@ Kode PHP:
 
 ![4php](https://user-images.githubusercontent.com/62318609/84558401-e0e63080-ad5c-11ea-98bf-df27c0ff7118.JPG)
 
-Output Web:
+**Output Web:**
 
 ![outputlat1](https://user-images.githubusercontent.com/62318609/84563270-81038000-ad84-11ea-8cda-923753e2a9f1.JPG)
 ![outputlat1b](https://user-images.githubusercontent.com/62318609/84563271-819c1680-ad84-11ea-8f4f-c6ce9138a541.JPG)
 
-
+**Nomor 2**
 ![lat2](https://user-images.githubusercontent.com/62318609/84558407-e3488a80-ad5c-11ea-935c-baa9fed0607e.JPG)
 ![lat21](https://user-images.githubusercontent.com/62318609/84558392-db88e600-ad5c-11ea-9f58-6068c2251a80.JPG)
 
-Kode HTML:
+**Kode HTML:**
 1. Menuliskan kode berikut untuk memulai pembuatan form
 
 ![1p](https://user-images.githubusercontent.com/62318609/84563279-8791f780-ad84-11ea-8559-de55665d5e68.JPG)
@@ -91,7 +91,7 @@ Kode HTML:
 
 ![8p](https://user-images.githubusercontent.com/62318609/84563269-7f39bc80-ad84-11ea-9a47-550594c722d0.JPG)
 
-Kode PHP: 
+**Kode PHP: **
 1. Menuliskan kode awal dari HTML(Disini saya menggabungkan HTML dan PHP, dimana tabel menggunakan kode html).
 
 ![1i](https://user-images.githubusercontent.com/62318609/84563277-8660ca80-ad84-11ea-8f47-34acec99ed5c.JPG)
@@ -108,7 +108,13 @@ Kode PHP:
 
 ![4i](https://user-images.githubusercontent.com/62318609/84563286-8b257e80-ad84-11ea-8fa3-2c1ea0e05e4f.JPG)
 
-Output Web:
+**Output Web:**
 
 ![outputlat2](https://user-images.githubusercontent.com/62318609/84563273-82cd4380-ad84-11ea-8dca-e1721beb6df3.JPG)
 ![outputlat2b](https://user-images.githubusercontent.com/62318609/84563276-84970700-ad84-11ea-9862-8c8220089fc2.JPG)
+
+Mengupload file ke Github
+
+![u1](https://user-images.githubusercontent.com/62318609/84563706-9cbc5580-ad87-11ea-8976-2e8b143ab74e.JPG)
+![u2](https://user-images.githubusercontent.com/62318609/84563708-9d54ec00-ad87-11ea-86ac-f2dcdebfcf5b.JPG)
+![u3](https://user-images.githubusercontent.com/62318609/84563701-99c16500-ad87-11ea-975e-d7e398c16fb5.JPG)
